@@ -1,0 +1,20 @@
+name: rlbench
+channels:
+- defaults
+dependencies:
+- python=3.10
+- pip
+- pip:
+  - numpy
+  - scipy
+  - tqdm
+  - matplotlib
+  - Pillow
+  - pyquaternion
+  - html-testRunner
+  - setuptools
+  - natsort
+  - pupil-apriltags
+  - absl-py
+  - opencv-python
+  - -e .
